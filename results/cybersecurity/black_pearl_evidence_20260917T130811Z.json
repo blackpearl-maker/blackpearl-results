@@ -1,0 +1,48 @@
+{
+  "benchmark_name": "Black Pearl V3 Cybersecurity Controlled Validation Benchmark",
+  "benchmark_version": "V3.5",
+  "benchmark_run_id": "BPV3-CISA-2026-09-17-RUN007",
+  "generated_at_utc": "2026-09-17T13:08:11.168459+00:00",
+  "methodology_notice": "Coherence is an internal deterministic prioritisation score. It is not CVSS, a calibrated exploit probability, a breach probability, or measured detection accuracy.",
+  "validation_notice": "Positive class = CVE in CISA KEV. Negative class = CVE present in NVD but not in KEV. This evaluates discrimination between KEV-listed and non-KEV vulnerabilities. It does NOT measure prediction of future exploitation.",
+  "kev_metadata": {
+    "source": "CISA Known Exploited Vulnerabilities Catalog",
+    "source_type": "live_public_feed_frozen_local",
+    "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+    "frozen_at_utc": "2026-09-16T23:19:35.579162+00:00",
+    "http_status": 200,
+    "records_available": 1713,
+    "sha256": "72b4e3489021d2ad50c4f9b8ddddd1608a9e6b87dd7beedc126f6341ea98f105",
+    "loaded_from": "frozen_snapshot",
+    "loaded_at_utc": "2026-09-17T12:51:52.886105+00:00"
+  },
+  "nvd_metadata": {
+    "source": "NVD 2.0 API",
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+    "kev_fetched": 272,
+    "bulk_fetched": 400,
+    "retrieved_at_utc": "2026-09-17T13:08:11.078807+00:00"
+  },
+  "feature_sets": {
+    "9_EF": ["cvss_base_norm", "attack_vector_norm", "attack_complexity_norm", "privileges_required_norm", "user_interaction_norm", "impact_norm", "exploitability_norm", "vendor_criticality", "recency_norm"],
+    "10_EF": ["cvss_base_norm", "attack_vector_norm", "attack_complexity_norm", "privileges_required_norm", "user_interaction_norm", "impact_norm", "exploitability_norm", "vendor_criticality", "recency_norm", "ransomware_flag"]
+  },
+  "validation": {
+    "n_total": 642,
+    "n_positives_kev": 271,
+    "n_negatives_nvd": 371,
+    "methods": {
+      "Random": {"n": 642, "auc": 0.4719567141763062, "p@10": 0.1, "p@50": 0.38, "p@100": 0.34, "auc_ci95": {"mean": 0.4711810081159765, "lo": 0.4256166243577575, "hi": 0.5181380884445048, "n": 2000}},
+      "CVSS-only": {"n": 642, "auc": 0.8168607831630877, "p@10": 1.0, "p@50": 0.9, "p@100": 0.91, "auc_ci95": {"mean": 0.8167451449361899, "lo": 0.7839581053729879, "hi": 0.8473869999639784, "n": 2000}},
+      "EPSS-only": {"n": 642, "auc": 0.9790980793904974, "p@10": 1.0, "p@50": 1.0, "p@100": 1.0, "auc_ci95": {"mean": 0.9791508219480877, "lo": 0.9650722661476748, "hi": 0.9899015635060446, "n": 2000}},
+      "9_EF Coherence": {"n": 642, "auc": 0.7664137018728678, "p@10": 1.0, "p@50": 1.0, "p@100": 0.86, "auc_ci95": {"mean": 0.7661228622529745, "lo": 0.7268365589404191, "hi": 0.8034504269278528, "n": 2000}},
+      "10_EF Coherence": {"n": 642, "auc": 0.7796172705662366, "p@10": 1.0, "p@50": 1.0, "p@100": 0.97, "auc_ci95": {"mean": 0.7793681002502993, "lo": 0.7400635584865363, "hi": 0.815679996890963, "n": 2000}}
+    }
+  },
+  "ablation": {
+    "9_EF_canonical": {"feature_set": "9_EF", "weights": [0.4, 0.35, 0.25], "auc": 0.7664137018728678, "p@50": 1.0, "p@100": 0.86},
+    "9_EF_equal": {"feature_set": "9_EF", "weights": [0.333, 0.333, 0.334], "auc": 0.7642205667339692, "p@50": 1.0, "p@100": 0.91},
+    "10_EF_canonical": {"feature_set": "10_EF", "weights": [0.4, 0.35, 0.25], "auc": 0.7796172705662366, "p@50": 1.0, "p@100": 0.97},
+    "10_EF_equal": {"feature_set": "10_EF", "weights": [0.333, 0.333, 0.334], "auc": 0.7796968400950856, "p@50": 1.0, "p@100": 0.98}
+  }
+}

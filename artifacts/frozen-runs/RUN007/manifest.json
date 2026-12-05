@@ -1,0 +1,28 @@
+{
+  "run_id": "BPV3-CISA-2026-09-17-RUN007",
+  "frozen_at_utc": "2026-09-17T15:19:50.985505+00:00",
+  "python_version": "3.13.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "artifacts": {
+    "population_csv": {
+      "filename": "black_pearl_population_20260917T130811Z.csv",
+      "sha256": "bbc86298a7b8cc70d969d7d7252af9ce0125a4083e01290a3e4c1b229966f46f",
+      "size_bytes": 115649
+    },
+    "evidence_json": {
+      "filename": "black_pearl_evidence_20260917T130811Z.json",
+      "sha256": "0526a406c608a30f7659b6e65cd23d67d2b3356c81ad1c3e7639e2a30f6715ff",
+      "size_bytes": 4673
+    },
+    "report_md": {
+      "filename": "black_pearl_report_20260917T130811Z.md",
+      "sha256": "9c5e21f38f29eac560ceaed2e8fef0a6a471f457b63f0daaa366989c5a1d1184",
+      "size_bytes": 2995
+    },
+    "kev_frozen_copy": {
+      "filename": "cisa_kev_frozen_copy_20260917T130811Z.json",
+      "sha256": "72b4e3489021d2ad50c4f9b8ddddd1608a9e6b87dd7beedc126f6341ea98f105",
+      "size_bytes": 1727984
+    }
+  }
+}
