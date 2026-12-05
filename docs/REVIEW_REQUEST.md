@@ -1,13 +1,18 @@
 # Request for Independent Review
 
-We invite independent researchers, security analysts, and auditors to review the evidence presented in this repository.
+We invite independent researchers, security analysts, and auditors to review the evidence presented in this repository. Results and figures are repository-reported unless independently reproduced.
 
-## What you can verify:
-1. **Data Integrity:** Verify the SHA-256 hashes in the `artifacts/sha256/` folder against the frozen datasets.
-2. **Determinism:** Confirm that RUN007 and RUN008 produced identical outputs from the same frozen inputs.
-3. **Statistical Validity:** Review the statistical methods (Randomization test p=0.0020, PEATH AUC 1.0, Spearman +0.5580) outlined in `VALIDATION.md`.
+## What you can verify
 
-## What we are seeking:
-We are looking for technical feedback on the reproducibility of our results. If you have questions regarding the frozen data or the output hashes, please open an Issue in this repository.
+1. **Data integrity:** Check SHA-256 values in `artifacts/sha256/` against the exact committed artifact bytes. Some manifest-listed run artifacts may not be present in the repository; confirm availability before attempting verification.
+2. **Run documentation:** Review the RUN007 and RUN008 manifests and reports. The available material does not by itself establish that the engine was independently rerun or that two runs produced identical outputs.
+3. **Statistical methods:** Review the tests described in [`VALIDATION.md`](VALIDATION.md), including the reported ransomware randomization result, the separate Spearman comparison, and the synthetic PEATH tests. Keep each analysis and population distinct.
+4. **Evidence gaps:** The supplied chart reports `n = 1,709`, `r = +0.077`, and `p = 0.0020`; it differs from the separate 1,766-record summary. The proposed `n = 1,808`, `r = +0.094`, and `p = 0.0010` result lacks its chart and underlying JSON/CSV in this repository and is not presented as verified evidence.
 
-We do not provide access to the source code or internal algorithmic logic, as it remains a proprietary trade secret.
+## Scope and limitations
+
+RUN004 compares KEV-listed CVEs with NVD-only CVEs in a particular sample; it does not measure future exploitation. Its 10_EF ransomware flag risks target leakage. PEATH uses synthetic scenarios and does not establish real-world exploit prediction. The engine source code and internal logic are proprietary and are not available for source-level review. Published checksums support file-integrity checks only; they do not prove independent reruns or validate the analysis.
+
+## Feedback
+
+We welcome technical feedback on reproducibility and interpretation. Please open an Issue with the relevant file paths, exact values, and reproduction steps. Do not post sensitive data or proprietary code.

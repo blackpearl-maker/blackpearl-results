@@ -14,6 +14,10 @@
 
 These metrics describe different populations and tasks; they are not a single comparative ranking. RUN004 does not measure future-exploitation prediction, and its 10_EF includes a ransomware flag that risks target leakage. PEATH uses synthetic scenarios and does not establish real-world exploit prediction. Results are repository-reported, not an independent audit.
 
+## Latest Validation Chart (n=1,709)
+
+The supplied chart reports **Coherence–ransomware r = +0.077** and a randomization-test **p = 0.0020**. Its year panel reports **r = +0.159**. These are chart-reported values, not independent verification; the displayed sample size and results differ from the separate 1,766-record summary in `docs/VALIDATION.md`. The underlying dataset and updated statistical evidence for the separately proposed n=1,808 / p=0.0010 results were not provided, so those newer figures are not presented here as verified results.
+
 ## Reports & Verification
 
 1. **RUN004 benchmark:** [report](results/cybersecurity/black_pearl_report_20261120T042752Z.md), [evidence JSON](results/cybersecurity/black_pearl_evidence_20261120T042752Z.json), and [review](results/cybersecurity/RUN004_REVIEW.md).
@@ -28,6 +32,7 @@ These metrics describe different populations and tasks; they are not a single co
 - RUN004 compares KEV-listed CVEs with NVD-only CVEs in a particular sample; publication windows and possible feature leakage limit interpretation.
 - PEATH results are synthetic and do not establish real-world exploit prediction.
 - The RUN004 population CSV and verified report/evidence/CSV SHA-256 values are outstanding.
+- The n=1,808 chart and supporting JSON/CSV evidence have not been supplied in this repository; do not treat the proposed r=+0.094 and p=0.0010 as verified repository results.
 - Proprietary engine code is not included, so source-level verification is not possible.
 - Some published observations have limited supporting timelines; see the [honeypot caveats](results/cybersecurity/HONEYPOT_RESULTS.md).
 

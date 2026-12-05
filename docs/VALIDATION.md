@@ -10,6 +10,8 @@ The supplied PEATH structural report displays two matching **truncated** fingerp
 
 The published validation summary reports 1,766 CISA KEV records, ransomware correlation `r = +0.090`, and a randomization test with 1,000 shuffles and `p = 0.0020`. These figures describe the stated dataset/test; they do not establish causal association or future exploitation prediction.
 
+A separately supplied chart (not accompanied by its underlying data or a committed image artifact) reports a Coherence distribution of `n = 1,709`, Coherence–ransomware correlation `r = +0.077`, and randomization-test `p = 0.0020`; its year panel reports `r = +0.159`. These differ from the 1,766-record summary above and should be treated as a distinct, unreconciled report until the source dataset and analysis artifacts are available. A proposed newer result (`n = 1,808`, `r = +0.094`, `p = 0.0010`) was mentioned, but the corresponding chart and supporting JSON/CSV were not supplied here, so it is not independently documented or verified in this repository.
+
 ## 3. EPSS correlation comparison (separate population/task)
 
 For a reported population of 3,000 non-KEV records, the summary gives Spearman correlation `+0.5580` between 9_EF and EPSS and `+0.3661` between CVSS and EPSS, a difference of `+0.1919`. This means 9_EF had greater rank association with EPSS than CVSS did in that reported comparison. It is not a 19-percentage-point gain, does not compare AUC, and does not establish universal or end-to-end prioritization superiority. EPSS and Coherence represent different measures and intended uses.
@@ -26,7 +28,7 @@ RUN004 reports 680 records (299 KEV positives and 381 NVD-only negatives). Its s
 | 9_EF Coherence | 0.6919 [0.648, 0.733] | 1.00 | 1.00 | 0.90 |
 | 10_EF Coherence | 0.7051 [0.661, 0.747] | 1.00 | 1.00 | 0.99 |
 
-For this benchmark task, EPSS has the highest reported overall AUC and perfect reported top-k precision; Coherence has perfect P@10/P@50, with lower AUC and lower P@100 for 9_EF (10_EF P@100 is 0.99). This task-specific result does not test all broader structural-analysis or prioritization use cases of the engine. Positive/negative publication windows may differ. The 10_EF `ransomware_flag` is non-zero only for some KEV-listed ransomware CVEs and creates target-leakage risk; treat it as an ablation, not clean generalization evidence. Detailed discussion and artifact status: [`RUN004_REVIEW.md`](../results/cybersecurity/RUN004_REVIEW.md).
+For this benchmark task, EPSS has the highest reported overall AUC and perfect reported top-k precision; Coherence has perfect P@10/P@50, with lower AUC and lower P@100 for 9_EF (10_EF P@100 is 0.99). The 10_EF includes `ransomware_flag`, which risks target leakage; see the RUN004 review. These are task-specific results, not future-exploitation predictions.
 
 ## 5. PEATH synthetic structural-path test
 
@@ -40,12 +42,14 @@ PEATH reports 300 synthetic labeled scenarios (150 feasible and 150 infeasible),
 | Baseline finding count | 0.9716 [0.957, 0.985] | 1.0000 | 0.0200 | 0.0333 | 0.0667 |
 | Baseline max CVSS-like | 0.6622 [0.610, 0.715] | 1.0000 | 0.0200 | 0.0267 | 0.0600 |
 
-The perfect reported AUC supports discrimination on this defined synthetic dataset. Retrieval metrics are also shown: MRR is 1.0 for all methods, and PEATH R@3/R@5/R@10 equals the sum-weight and finding-count baselines. Interpret each metric rather than inferring a universal advantage from AUC alone. Full report: [`PEATH_validation.md`](../results/cybersecurity/PEATH_validation.md).
+The perfect reported AUC supports discrimination on this defined synthetic dataset. Retrieval metrics are also shown: MRR is 1.0 for all methods, and PEATH R@3/R@5/R@10 equals the sum-weight and finding-count baselines. This does not establish real-world exploit prediction.
 
 ## 6. Honeypot
 
-Two passive-listener reports state 600-second duration and zero events. The timelines supplied for `HONEYPOT-20261010-170811` and `HONEYPOT-20261010-170936` contain only two polls 10 seconds apart and one poll, respectively. They do not independently establish a continuous 600-second observation. Zero events in these records is not a broad false-positive-rate estimate. See [`HONEYPOT_RESULTS.md`](../results/cybersecurity/HONEYPOT_RESULTS.md).
+Two passive-listener reports state 600-second duration and zero events. The timelines supplied for `HONEYPOT-20261010-170811` and `HONEYPOT-20261010-170936` contain only two polls 10 seconds apart, so the claimed full observation period is not independently verified by the timelines.
+
+A user-provided incident log records two `KILL SWITCH SIMULATED` actions for private-network addresses. It is simulation evidence only and does not establish a live containment event or production response.
 
 ## 7. Integrity, limitations, and next review
 
-SHA-256 values in frozen manifests/checksum lists identify specific artifacts and should be checked against the exact bytes. The RUN004 report/evidence are published, but its supplied population CSV is not yet committed; the RUN004 manifest documents this gap and distinguishes Git blob IDs from SHA-256. Keep run files and hashes attached to their own run IDs. Independent replication, matched publication windows, full fingerprints, leakage-controlled ablations, and task-specific baselines remain appropriate review steps.
+SHA-256 values in frozen manifests/checksum lists identify specific artifacts and should be checked against the exact bytes. The RUN004 report/evidence are published, but its supplied population CSV and verified report/evidence/CSV SHA-256 values remain outstanding. A hash does not prove that the engine was independently rerun. Review task-specific sample definitions, missing artifacts, possible feature leakage, synthetic scope, and any limits on independent replication before interpreting results.
