@@ -16,15 +16,17 @@ These metrics describe different populations and tasks; they are not a single co
 
 ## Latest Validation Chart (n=1,709)
 
-The supplied chart reports **Coherence–ransomware r = +0.077** and a randomization-test **p = 0.0020**. Its year panel reports **r = +0.159**. These are chart-reported values, not independent verification; the displayed sample size and results differ from the separate 1,766-record summary in `docs/VALIDATION.md`. The underlying dataset and updated statistical evidence for the separately proposed n=1,808 / p=0.0010 results were not provided, so those newer figures are not presented here as verified results.
+The supplied chart reports **Coherence–ransomware r = +0.077** and a randomization-test **p = 0.0020**. Its year panel reports **r = +0.159**. These are chart-reported values, not independent verification; the displayed sample size and results differ from the separate 1,766-record summary in `docs/VALIDATION.md`. The proposed n=1,808 / r=+0.094 / p=0.0010 results remain unverified: the corresponding chart and supporting KEV statistical JSON/CSV were not supplied. The signal benchmark CSV below is a separate artifact and is not that KEV evidence.
 
 ## Reports & Verification
 
 1. **RUN004 benchmark:** [report](results/cybersecurity/black_pearl_report_20261120T042752Z.md), [evidence JSON](results/cybersecurity/black_pearl_evidence_20261120T042752Z.json), and [review](results/cybersecurity/RUN004_REVIEW.md).
 2. **Structural tests:** [PEATH validation](results/cybersecurity/PEATH_validation.md), [PEATH report](results/cybersecurity/PEATH_report.pdf), and [hard structural-path report](results/peath_hard_report_20261103T204349Z.md).
-3. **Correlation scope:** [non-KEV validation](results/cybersecurity/NONKEV_validation.md) and [validation overview](docs/VALIDATION.md).
-4. **Frozen run manifests and checksum lists:** [RUN007 manifest](artifacts/frozen-runs/RUN007/MANIFEST.md) / [checksums](artifacts/sha256/RUN007.sha256); [RUN008 manifest](artifacts/frozen-runs/RUN008/MANIFEST.md) / [checksums](artifacts/sha256/RUN008.sha256). Check that each named artifact is present before attempting verification; a listed hash is not proof of an independent rerun.
-5. **Review process:** [review guide](REVIEW.md), [execution guide](GITHUB_EXECUTION_GUIDE.md), and [independent review request](docs/REVIEW_REQUEST.md).
+3. **Signal benchmark data:** [black_pearl_v2.csv](results/cybersecurity/black_pearl_v2.csv) contains the supplied synthetic signal summary (including sine and white-noise rows); it is distinct from the KEV/ransomware validation.
+4. **Simulation log:** [incident_response_20261010.log](results/cybersecurity/incident_response_20261010.log) records two actions explicitly marked `KILL SWITCH SIMULATED`; it is not evidence of live containment.
+5. **Correlation scope:** [non-KEV validation](results/cybersecurity/NONKEV_validation.md) and [validation overview](docs/VALIDATION.md).
+6. **Frozen run manifests and checksum lists:** [RUN007 manifest](artifacts/frozen-runs/RUN007/MANIFEST.md) / [checksums](artifacts/sha256/RUN007.sha256); [RUN008 manifest](artifacts/frozen-runs/RUN008/MANIFEST.md) / [checksums](artifacts/sha256/RUN008.sha256). Check that each named artifact is present before attempting verification; a listed hash is not proof of an independent rerun.
+7. **Review process:** [review guide](REVIEW.md), [execution guide](GITHUB_EXECUTION_GUIDE.md), and [independent review request](docs/REVIEW_REQUEST.md).
 
 ## Limitations & Known Gaps
 
@@ -32,7 +34,7 @@ The supplied chart reports **Coherence–ransomware r = +0.077** and a randomiza
 - RUN004 compares KEV-listed CVEs with NVD-only CVEs in a particular sample; publication windows and possible feature leakage limit interpretation.
 - PEATH results are synthetic and do not establish real-world exploit prediction.
 - The RUN004 population CSV and verified report/evidence/CSV SHA-256 values are outstanding.
-- The n=1,808 chart and supporting JSON/CSV evidence have not been supplied in this repository; do not treat the proposed r=+0.094 and p=0.0010 as verified repository results.
+- The proposed n=1,808 KEV statistical result and its chart/source data are not present; its r=+0.094 and p=0.0010 must not be treated as verified repository results.
 - Proprietary engine code is not included, so source-level verification is not possible.
 - Some published observations have limited supporting timelines; see the [honeypot caveats](results/cybersecurity/HONEYPOT_RESULTS.md).
 
