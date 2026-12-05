@@ -1,0 +1,301 @@
+scenario_id,label,n_findings,types,engine_stages,PEATH_structural_coherence,Baseline_max_weight,Baseline_sum_weight,Baseline_finding_count,Baseline_max_cvss_like,peath_score
+F0004,1,3,Exposed Path;XSS;Authentication Bypass,1;2;3,0.85,0.9,0.6333333333333333,0.6,0.9,0.85
+I0083,0,2,Missing Header;Open Redirect,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+F0119,1,3,Missing Header;SQL Injection;Open Redirect,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0004,0,3,Missing Header;Missing Header;Exposed Path,1;1;1,0.15,0.9,0.6333333333333333,0.6,0.9,0.15
+I0127,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.5,0.3333333333333333,0.4,0.5,0.3
+F0071,1,4,Exposed Path;SQL Injection;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+F0131,1,3,Missing Header;XSS;Authentication Bypass,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0037,0,1,Authentication Bypass,3,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0001,0,1,XSS,2,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0028,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+F0019,1,3,Missing Header;LFI;Open Redirect,1;2;3,0.85,0.7,0.6333333333333333,0.6,0.7,0.85
+I0039,0,2,Missing Header;Exposed Path,1;1,0.15,0.9,0.4666666666666667,0.4,0.9,0.15
+F0134,1,4,Missing Header;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0048,0,1,Exposed Path,1,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+F0051,1,4,Exposed Path;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.8666666666666667,0.8,0.9,1.0
+F0037,1,4,Missing Header;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+I0129,0,1,LFI,2,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0145,0,2,SQL Injection;LFI,2;2,0.15,0.9,0.6,0.4,0.9,0.15
+I0099,0,1,LFI,2,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+I0126,0,1,Data Leak,4,0.0,0.9,0.3,0.2,0.9,0.0
+F0057,1,3,Missing Header;LFI;Authentication Bypass,1;2;3,0.85,0.9,0.8333333333333334,0.6,0.9,0.85
+F0016,1,3,Exposed Path;XSS;Authentication Bypass,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+F0082,1,3,Missing Header;LFI;Open Redirect,1;2;3,0.85,0.7,0.6333333333333333,0.6,0.7,0.85
+F0083,1,4,Missing Header;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+F0070,1,3,Exposed Path;LFI;Authentication Bypass,1;2;3,0.85,0.7,0.5666666666666667,0.6,0.7,0.85
+F0034,1,3,Missing Header;LFI;Authentication Bypass,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+I0060,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+I0115,0,2,SQL Injection;LFI,2;2,0.15,0.9,0.5333333333333333,0.4,0.9,0.15
+F0091,1,3,Missing Header;SQL Injection;Open Redirect,1;2;3,0.85,0.7,0.6333333333333333,0.6,0.7,0.85
+I0079,0,2,Exposed Path;Open Redirect,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+F0048,1,4,Exposed Path;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.7,0.7333333333333333,0.8,0.7,1.0
+F0072,1,3,Missing Header;XSS;Authentication Bypass,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0068,0,1,Open Redirect,3,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0050,0,1,Open Redirect,3,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+I0100,0,1,Data Leak,4,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+F0080,1,4,Missing Header;LFI;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0143,0,3,Exposed Path;Missing Header;Exposed Path,1;1;1,0.15,0.9,0.7666666666666667,0.6,0.9,0.15
+I0098,0,2,Exposed Path;Exposed Path,1;1,0.15,0.7,0.4666666666666667,0.4,0.7,0.15
+I0089,0,2,Exposed Path;Open Redirect,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+I0073,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.9,0.4666666666666667,0.4,0.9,0.3
+F0097,1,4,Exposed Path;SQL Injection;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+F0140,1,3,Missing Header;XSS;Authentication Bypass,1;2;3,0.85,0.7,0.5666666666666667,0.6,0.7,0.85
+F0125,1,4,Exposed Path;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+I0038,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.9,0.4666666666666667,0.4,0.9,0.3
+F0043,1,4,Exposed Path;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.7,0.8,0.8,0.7,1.0
+I0032,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+F0060,1,3,Missing Header;LFI;Authentication Bypass,1;2;3,0.85,0.7,0.5666666666666667,0.6,0.7,0.85
+F0113,1,3,Exposed Path;LFI;Open Redirect,1;2;3,0.85,0.9,0.8333333333333334,0.6,0.9,0.85
+F0032,1,3,Exposed Path;LFI;Authentication Bypass,1;2;3,0.85,0.9,0.8333333333333334,0.6,0.9,0.85
+I0146,0,2,Exposed Path;Open Redirect,1;3,0.3,0.7,0.4666666666666667,0.4,0.7,0.3
+I0011,0,3,XSS;XSS;LFI,2;2;2,0.15,0.9,0.7666666666666667,0.6,0.9,0.15
+F0012,1,4,Exposed Path;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0121,0,3,Exposed Path;Exposed Path;Exposed Path,1;1;1,0.15,0.9,0.7666666666666667,0.6,0.9,0.15
+F0031,1,3,Exposed Path;LFI;Open Redirect,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+F0000,1,3,Missing Header;SQL Injection;Authentication Bypass,1;2;3,0.85,0.9,0.6333333333333333,0.6,0.9,0.85
+I0024,0,2,Missing Header;Open Redirect,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+F0055,1,3,Missing Header;XSS;Open Redirect,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0139,0,1,Exposed Path,1,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+F0105,1,3,Exposed Path;LFI;Open Redirect,1;2;3,0.85,0.7,0.5666666666666667,0.6,0.7,0.85
+F0028,1,4,Missing Header;SQL Injection;Open Redirect;Data Leak,1;2;3;4,1.0,0.7,0.8666666666666667,0.8,0.7,1.0
+F0074,1,3,Missing Header;XSS;Authentication Bypass,1;2;3,0.85,0.9,0.6333333333333333,0.6,0.9,0.85
+F0020,1,3,Missing Header;XSS;Open Redirect,1;2;3,0.85,0.7,0.5666666666666667,0.6,0.7,0.85
+I0140,0,2,LFI;XSS,2;2,0.15,0.9,0.5333333333333333,0.4,0.9,0.15
+F0120,1,3,Exposed Path;SQL Injection;Authentication Bypass,1;2;3,0.85,0.9,0.6333333333333333,0.6,0.9,0.85
+I0133,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.9,0.4666666666666667,0.4,0.9,0.3
+I0131,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+I0148,0,2,Exposed Path;Open Redirect,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+F0093,1,3,Exposed Path;XSS;Open Redirect,1;2;3,0.85,0.9,0.9,0.6,0.9,0.85
+I0017,0,2,Exposed Path;Open Redirect,1;3,0.3,0.5,0.3333333333333333,0.4,0.5,0.3
+I0081,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.5,0.3333333333333333,0.4,0.5,0.3
+F0094,1,3,Missing Header;XSS;Open Redirect,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0031,0,1,Open Redirect,3,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0076,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.9,0.4666666666666667,0.4,0.9,0.3
+I0094,0,1,Data Leak,4,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+F0053,1,3,Exposed Path;LFI;Authentication Bypass,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+F0146,1,4,Exposed Path;LFI;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.8666666666666667,0.8,0.9,1.0
+F0065,1,3,Missing Header;XSS;Open Redirect,1;2;3,0.85,0.5,0.5,0.6,0.5,0.85
+I0091,0,1,Missing Header,1,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0108,0,2,Exposed Path;Missing Header,1;1,0.15,0.7,0.4,0.4,0.7,0.15
+I0055,0,1,Missing Header,1,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+F0098,1,4,Missing Header;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0096,0,1,LFI,2,0.0,0.9,0.3,0.2,0.9,0.0
+F0030,1,4,Exposed Path;LFI;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.8,0.8,0.9,1.0
+F0015,1,3,Exposed Path;XSS;Open Redirect,1;2;3,0.85,0.9,0.6333333333333333,0.6,0.9,0.85
+F0104,1,4,Exposed Path;SQL Injection;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+I0007,0,2,Exposed Path;Open Redirect,1;3,0.3,0.9,0.4666666666666667,0.4,0.9,0.3
+I0077,0,1,Data Leak,4,0.0,0.9,0.3,0.2,0.9,0.0
+F0010,1,4,Exposed Path;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+I0069,0,2,Exposed Path;Open Redirect,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+I0088,0,1,XSS,2,0.0,0.9,0.3,0.2,0.9,0.0
+I0030,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+I0120,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.7,0.4666666666666667,0.4,0.7,0.3
+F0086,1,4,Missing Header;SQL Injection;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+F0022,1,3,Exposed Path;XSS;Open Redirect,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0019,0,1,LFI,2,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+F0117,1,3,Missing Header;LFI;Authentication Bypass,1;2;3,0.85,0.7,0.5666666666666667,0.6,0.7,0.85
+F0045,1,3,Missing Header;SQL Injection;Authentication Bypass,1;2;3,0.85,0.9,0.8333333333333334,0.6,0.9,0.85
+I0040,0,2,Exposed Path;Open Redirect,1;3,0.3,0.5,0.3333333333333333,0.4,0.5,0.3
+I0085,0,3,LFI;SQL Injection;LFI,2;2;2,0.15,0.9,0.7,0.6,0.9,0.15
+I0025,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.9,0.6,0.4,0.9,0.3
+I0134,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+F0078,1,3,Missing Header;LFI;Open Redirect,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+F0049,1,4,Exposed Path;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0062,0,1,Missing Header,1,0.0,0.9,0.3,0.2,0.9,0.0
+F0145,1,4,Exposed Path;LFI;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0008,0,2,Missing Header;Open Redirect,1;3,0.3,0.5,0.3333333333333333,0.4,0.5,0.3
+F0067,1,4,Exposed Path;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0087,0,2,Exposed Path;Open Redirect,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+F0085,1,3,Exposed Path;SQL Injection;Authentication Bypass,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+F0033,1,4,Missing Header;SQL Injection;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.8,0.8,0.9,1.0
+F0014,1,4,Exposed Path;SQL Injection;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.8,0.8,0.9,1.0
+I0114,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+I0049,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+F0041,1,3,Exposed Path;LFI;Open Redirect,1;2;3,0.85,0.9,0.6333333333333333,0.6,0.9,0.85
+F0046,1,3,Exposed Path;SQL Injection;Authentication Bypass,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+F0023,1,3,Missing Header;SQL Injection;Open Redirect,1;2;3,0.85,0.9,0.8333333333333334,0.6,0.9,0.85
+F0068,1,4,Missing Header;LFI;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.8,0.8,0.9,1.0
+F0111,1,3,Exposed Path;LFI;Open Redirect,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+I0056,0,2,LFI;XSS,2;2,0.15,0.5,0.3333333333333333,0.4,0.5,0.15
+I0111,0,2,Missing Header;Open Redirect,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+F0073,1,3,Exposed Path;XSS;Open Redirect,1;2;3,0.85,0.7,0.5666666666666667,0.6,0.7,0.85
+F0008,1,3,Missing Header;XSS;Authentication Bypass,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+F0135,1,4,Exposed Path;LFI;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.8666666666666667,0.8,0.9,1.0
+I0080,0,1,Authentication Bypass,3,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0065,0,2,Exposed Path;Open Redirect,1;3,0.3,0.9,0.4666666666666667,0.4,0.9,0.3
+I0092,0,1,SQL Injection,2,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+I0102,0,2,SQL Injection;SQL Injection,2;2,0.15,0.7,0.4666666666666667,0.4,0.7,0.15
+I0119,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+I0142,0,1,Missing Header,1,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+F0001,1,3,Exposed Path;SQL Injection;Authentication Bypass,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+F0099,1,4,Missing Header;LFI;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.7,0.8,0.8,0.7,1.0
+I0043,0,3,Missing Header;Exposed Path;Exposed Path,1;1;1,0.15,0.9,0.8333333333333334,0.6,0.9,0.15
+I0009,0,1,Exposed Path,1,0.0,0.9,0.3,0.2,0.9,0.0
+F0050,1,3,Missing Header;XSS;Authentication Bypass,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+F0007,1,3,Exposed Path;LFI;Authentication Bypass,1;2;3,0.85,0.7,0.5666666666666667,0.6,0.7,0.85
+F0101,1,4,Missing Header;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0078,0,3,Missing Header;Missing Header;Exposed Path,1;1;1,0.15,0.9,0.7,0.6,0.9,0.15
+F0138,1,3,Exposed Path;SQL Injection;Open Redirect,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+F0047,1,3,Exposed Path;SQL Injection;Authentication Bypass,1;2;3,0.85,0.9,0.8333333333333334,0.6,0.9,0.85
+F0103,1,3,Missing Header;LFI;Authentication Bypass,1;2;3,0.85,0.7,0.5666666666666667,0.6,0.7,0.85
+F0059,1,3,Missing Header;LFI;Authentication Bypass,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0035,0,1,Authentication Bypass,3,0.0,0.9,0.3,0.2,0.9,0.0
+F0109,1,3,Missing Header;SQL Injection;Authentication Bypass,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+I0117,0,3,XSS;XSS;LFI,2;2;2,0.15,0.7,0.7,0.6,0.7,0.15
+I0054,0,3,LFI;SQL Injection;XSS,2;2;2,0.15,0.7,0.5666666666666667,0.6,0.7,0.15
+F0040,1,4,Missing Header;SQL Injection;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+F0141,1,3,Exposed Path;SQL Injection;Authentication Bypass,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+F0044,1,4,Missing Header;LFI;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0136,0,1,Data Leak,4,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+F0062,1,3,Exposed Path;LFI;Open Redirect,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0064,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.5,0.3333333333333333,0.4,0.5,0.3
+I0116,0,2,Missing Header;Open Redirect,1;3,0.3,0.7,0.4666666666666667,0.4,0.7,0.3
+I0067,0,1,XSS,2,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+F0005,1,3,Missing Header;SQL Injection;Open Redirect,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0104,0,1,Missing Header,1,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+I0061,0,2,Exposed Path;Open Redirect,1;3,0.3,0.9,0.6,0.4,0.9,0.3
+F0076,1,3,Exposed Path;LFI;Authentication Bypass,1;2;3,0.85,0.7,0.6333333333333333,0.6,0.7,0.85
+F0017,1,3,Exposed Path;LFI;Authentication Bypass,1;2;3,0.85,0.9,0.9,0.6,0.9,0.85
+F0081,1,4,Exposed Path;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+F0115,1,4,Missing Header;LFI;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.7,0.8,0.8,0.7,1.0
+F0112,1,3,Exposed Path;LFI;Open Redirect,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+F0024,1,3,Missing Header;XSS;Open Redirect,1;2;3,0.85,0.7,0.7,0.6,0.7,0.85
+F0121,1,4,Exposed Path;SQL Injection;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+I0066,0,2,Exposed Path;Open Redirect,1;3,0.3,0.5,0.3333333333333333,0.4,0.5,0.3
+I0082,0,2,Exposed Path;Exposed Path,1;1,0.15,0.9,0.5333333333333333,0.4,0.9,0.15
+F0133,1,3,Exposed Path;XSS;Open Redirect,1;2;3,0.85,0.9,0.6333333333333333,0.6,0.9,0.85
+F0052,1,4,Missing Header;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.7,0.9333333333333333,0.8,0.7,1.0
+F0116,1,4,Exposed Path;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+F0087,1,4,Exposed Path;SQL Injection;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+F0079,1,4,Exposed Path;LFI;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.7,0.8,0.8,0.7,1.0
+F0089,1,4,Exposed Path;LFI;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+F0036,1,4,Missing Header;SQL Injection;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.8666666666666667,0.8,0.9,1.0
+F0029,1,3,Missing Header;LFI;Open Redirect,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+I0071,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.9,0.4666666666666667,0.4,0.9,0.3
+F0106,1,4,Missing Header;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+F0075,1,3,Missing Header;XSS;Open Redirect,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+F0026,1,4,Missing Header;SQL Injection;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+F0123,1,3,Missing Header;LFI;Open Redirect,1;2;3,0.85,0.9,0.8333333333333334,0.6,0.9,0.85
+F0006,1,3,Exposed Path;LFI;Authentication Bypass,1;2;3,0.85,0.7,0.6333333333333333,0.6,0.7,0.85
+F0088,1,4,Exposed Path;SQL Injection;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+F0038,1,3,Missing Header;XSS;Authentication Bypass,1;2;3,0.85,0.7,0.6333333333333333,0.6,0.7,0.85
+I0147,0,1,LFI,2,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0045,0,1,XSS,2,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0000,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+I0058,0,2,Exposed Path;Open Redirect,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+F0118,1,4,Missing Header;LFI;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0144,0,1,SQL Injection,2,0.0,0.9,0.3,0.2,0.9,0.0
+F0095,1,4,Missing Header;SQL Injection;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+I0090,0,1,Exposed Path,1,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0047,0,3,SQL Injection;LFI;SQL Injection,2;2;2,0.15,0.9,0.7,0.6,0.9,0.15
+F0147,1,3,Exposed Path;XSS;Open Redirect,1;2;3,0.85,0.9,0.8333333333333334,0.6,0.9,0.85
+I0026,0,1,Data Leak,4,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+F0148,1,4,Missing Header;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+F0142,1,4,Missing Header;SQL Injection;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+F0132,1,3,Exposed Path;LFI;Open Redirect,1;2;3,0.85,0.7,0.6333333333333333,0.6,0.7,0.85
+I0041,0,3,SQL Injection;XSS;LFI,2;2;2,0.15,0.9,0.7,0.6,0.9,0.15
+F0130,1,3,Exposed Path;LFI;Authentication Bypass,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+F0056,1,4,Exposed Path;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+F0066,1,4,Missing Header;SQL Injection;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+F0025,1,4,Missing Header;SQL Injection;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+F0002,1,4,Missing Header;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+I0132,0,2,LFI;SQL Injection,2;2,0.15,0.9,0.5333333333333333,0.4,0.9,0.15
+F0110,1,3,Missing Header;LFI;Authentication Bypass,1;2;3,0.85,0.7,0.7,0.6,0.7,0.85
+I0124,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.9,0.6,0.4,0.9,0.3
+F0084,1,3,Exposed Path;LFI;Authentication Bypass,1;2;3,0.85,0.7,0.6333333333333333,0.6,0.7,0.85
+I0118,0,1,Open Redirect,3,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+I0110,0,3,Missing Header;Missing Header;Exposed Path,1;1;1,0.15,0.9,0.7666666666666667,0.6,0.9,0.15
+I0105,0,2,Missing Header;Open Redirect,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+I0023,0,2,SQL Injection;XSS,2;2,0.15,0.9,0.4666666666666667,0.4,0.9,0.15
+I0063,0,2,XSS;XSS,2;2,0.15,0.5,0.3333333333333333,0.4,0.5,0.15
+F0144,1,4,Missing Header;LFI;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.7,0.9333333333333333,0.8,0.7,1.0
+F0011,1,4,Missing Header;LFI;Open Redirect;Data Leak,1;2;3;4,1.0,0.7,0.8,0.8,0.7,1.0
+I0006,0,2,XSS;SQL Injection,2;2,0.15,0.9,0.4666666666666667,0.4,0.9,0.15
+I0015,0,1,Open Redirect,3,0.0,0.9,0.3,0.2,0.9,0.0
+F0042,1,4,Exposed Path;LFI;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.8,0.8,0.9,1.0
+I0125,0,2,LFI;LFI,2;2,0.15,0.7,0.4,0.4,0.7,0.15
+I0137,0,2,Missing Header;Open Redirect,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+I0097,0,2,LFI;XSS,2;2,0.15,0.9,0.6,0.4,0.9,0.15
+F0063,1,4,Exposed Path;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+I0046,0,1,XSS,2,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+F0027,1,3,Missing Header;XSS;Open Redirect,1;2;3,0.85,0.7,0.5666666666666667,0.6,0.7,0.85
+F0021,1,3,Missing Header;SQL Injection;Authentication Bypass,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+I0123,0,1,Missing Header,1,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+I0002,0,1,Exposed Path,1,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+F0137,1,4,Exposed Path;LFI;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0057,0,1,Data Leak,4,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0029,0,1,XSS,2,0.0,0.9,0.3,0.2,0.9,0.0
+I0112,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+I0093,0,2,Exposed Path;Exposed Path,1;1,0.15,0.9,0.6,0.4,0.9,0.15
+F0009,1,3,Exposed Path;SQL Injection;Authentication Bypass,1;2;3,0.85,0.7,0.6333333333333333,0.6,0.7,0.85
+F0139,1,3,Exposed Path;LFI;Open Redirect,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0109,0,2,Exposed Path;Open Redirect,1;3,0.3,0.9,0.4666666666666667,0.4,0.9,0.3
+I0027,0,2,Exposed Path;Open Redirect,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+I0072,0,2,SQL Injection;SQL Injection,2;2,0.15,0.9,0.4666666666666667,0.4,0.9,0.15
+F0129,1,3,Exposed Path;LFI;Open Redirect,1;2;3,0.85,0.9,0.6333333333333333,0.6,0.9,0.85
+F0136,1,3,Exposed Path;LFI;Authentication Bypass,1;2;3,0.85,0.9,0.9,0.6,0.9,0.85
+I0113,0,1,Open Redirect,3,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0107,0,2,XSS;SQL Injection,2;2,0.15,0.9,0.5333333333333333,0.4,0.9,0.15
+F0122,1,3,Exposed Path;XSS;Open Redirect,1;2;3,0.85,0.9,0.7,0.6,0.9,0.85
+I0130,0,3,SQL Injection;XSS;LFI,2;2;2,0.15,0.9,0.7,0.6,0.9,0.15
+F0114,1,4,Missing Header;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+F0018,1,3,Missing Header;XSS;Authentication Bypass,1;2;3,0.85,0.9,0.8333333333333334,0.6,0.9,0.85
+F0096,1,4,Exposed Path;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0138,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.9,0.4666666666666667,0.4,0.9,0.3
+F0108,1,3,Missing Header;SQL Injection;Authentication Bypass,1;2;3,0.85,0.9,0.6333333333333333,0.6,0.9,0.85
+I0033,0,2,Missing Header;Open Redirect,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+I0149,0,2,Missing Header;Exposed Path,1;1,0.15,0.7,0.4666666666666667,0.4,0.7,0.15
+I0135,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.9,0.6,0.4,0.9,0.3
+F0064,1,4,Missing Header;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.7,0.8,0.8,0.7,1.0
+F0061,1,4,Exposed Path;LFI;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+F0077,1,3,Exposed Path;SQL Injection;Open Redirect,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0012,0,1,Open Redirect,3,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+I0106,0,2,Missing Header;Open Redirect,1;3,0.3,0.9,0.6,0.4,0.9,0.3
+F0127,1,4,Missing Header;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0022,0,1,LFI,2,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+I0059,0,2,XSS;LFI,2;2,0.15,0.5,0.3333333333333333,0.4,0.5,0.15
+F0035,1,3,Exposed Path;XSS;Authentication Bypass,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0122,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.9,0.4666666666666667,0.4,0.9,0.3
+I0074,0,2,LFI;LFI,2;2,0.15,0.9,0.6,0.4,0.9,0.15
+F0107,1,4,Exposed Path;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+I0086,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.7,0.4666666666666667,0.4,0.7,0.3
+F0013,1,4,Missing Header;SQL Injection;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+F0092,1,3,Exposed Path;XSS;Authentication Bypass,1;2;3,0.85,0.7,0.5666666666666667,0.6,0.7,0.85
+I0128,0,1,Missing Header,1,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+F0058,1,3,Exposed Path;XSS;Authentication Bypass,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0036,0,2,Missing Header;Open Redirect,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+I0051,0,1,Data Leak,4,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+F0143,1,3,Exposed Path;SQL Injection;Open Redirect,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0042,0,3,XSS;LFI;LFI,2;2;2,0.15,0.9,0.8333333333333334,0.6,0.9,0.15
+I0016,0,3,XSS;SQL Injection;XSS,2;2;2,0.15,0.7,0.5666666666666667,0.6,0.7,0.15
+F0124,1,4,Exposed Path;SQL Injection;Open Redirect;Data Leak,1;2;3;4,1.0,0.7,0.8,0.8,0.7,1.0
+I0101,0,1,Exposed Path,1,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+F0149,1,4,Exposed Path;LFI;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+I0013,0,2,XSS;XSS,2;2,0.15,0.5,0.3333333333333333,0.4,0.5,0.15
+I0053,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.9,0.4666666666666667,0.4,0.9,0.3
+F0090,1,4,Exposed Path;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0010,0,1,Missing Header,1,0.0,0.9,0.3,0.2,0.9,0.0
+I0095,0,2,Exposed Path;Authentication Bypass,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+F0102,1,4,Missing Header;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.7,0.8,0.8,0.7,1.0
+I0014,0,1,Data Leak,4,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+I0003,0,1,LFI,2,0.0,0.9,0.3,0.2,0.9,0.0
+I0141,0,2,Exposed Path;Open Redirect,1;3,0.3,0.9,0.5333333333333333,0.4,0.9,0.3
+I0070,0,3,Exposed Path;Exposed Path;Missing Header,1;1;1,0.15,0.9,0.7666666666666667,0.6,0.9,0.15
+I0021,0,2,LFI;XSS,2;2,0.15,0.9,0.5333333333333333,0.4,0.9,0.15
+I0075,0,2,Exposed Path;Open Redirect,1;3,0.3,0.7,0.4666666666666667,0.4,0.7,0.3
+I0018,0,1,Data Leak,4,0.0,0.5,0.16666666666666666,0.2,0.5,0.0
+I0044,0,1,Exposed Path,1,0.0,0.7,0.23333333333333334,0.2,0.7,0.0
+I0020,0,1,SQL Injection,2,0.0,0.9,0.3,0.2,0.9,0.0
+I0052,0,1,Open Redirect,3,0.0,0.9,0.3,0.2,0.9,0.0
+F0003,1,3,Missing Header;XSS;Open Redirect,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0005,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.7,0.4,0.4,0.7,0.3
+F0069,1,4,Missing Header;SQL Injection;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
+F0054,1,3,Exposed Path;LFI;Open Redirect,1;2;3,0.85,0.9,0.7666666666666667,0.6,0.9,0.85
+I0084,0,1,Open Redirect,3,0.0,0.9,0.3,0.2,0.9,0.0
+F0100,1,4,Missing Header;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0103,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.9,0.6,0.4,0.9,0.3
+F0126,1,4,Exposed Path;XSS;Authentication Bypass;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+F0128,1,4,Exposed Path;SQL Injection;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,0.9333333333333333,0.8,0.9,1.0
+I0034,0,2,Missing Header;Authentication Bypass,1;3,0.3,0.9,0.6,0.4,0.9,0.3
+F0039,1,4,Exposed Path;XSS;Open Redirect;Data Leak,1;2;3;4,1.0,0.9,1.0,0.8,0.9,1.0
