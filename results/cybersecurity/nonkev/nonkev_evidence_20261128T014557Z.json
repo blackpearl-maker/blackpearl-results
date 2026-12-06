@@ -1,0 +1,41 @@
+{
+  "benchmark_name": "Non-KEV Population Validation",
+  "benchmark_version": "V1.0",
+  "benchmark_run_id": "NONKEV-2026-09-18-RUN001",
+  "generated_at_utc": "2026-11-28T01:45:57.872700+00:00",
+  "scope_notice": "Non-KEV population has no ground-truth labels. Test A measures correlation with EPSS. Test B measures self-consistency. This is NOT a classification task.",
+  "n_records": 3000,
+  "test_a_epss_correlation": {
+    "n": 3000,
+    "spearman_coherence_vs_epss": 0.6325257156139684,
+    "spearman_coherence_vs_epss_ci95": {
+      "mean": 0.6320435219623913,
+      "lo": 0.6101484109720458,
+      "hi": 0.6541736069748452,
+      "n": 2000
+    },
+    "spearman_cvss_vs_epss": 0.3876166479574053
+  },
+  "test_b_self_consistency": {
+    "n": 3000,
+    "min": 0.4421,
+    "mean": 0.7317823333333332,
+    "median": 0.7369,
+    "max": 0.902,
+    "std": 0.0771883769395079,
+    "zeros": 0,
+    "ones": 0,
+    "collapse": false
+  },
+  "determinism": {
+    "fingerprint_a": "a10ea2b20e7249256afde82f7fcb72f6363880bedb35f00c59c192eb06dfedd1",
+    "fingerprint_b": "a10ea2b20e7249256afde82f7fcb72f6363880bedb35f00c59c192eb06dfedd1",
+    "match": true
+  },
+  "timing_seconds": {
+    "total_s": 0.4536045649983862
+  },
+  "memory_peak_mb": {
+    "peak_mb": 1.6261978149414062
+  }
+}
